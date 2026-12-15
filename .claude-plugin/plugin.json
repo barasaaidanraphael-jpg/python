@@ -1,0 +1,9 @@
+{
+  "name": "python",
+  "description": "Python project plugin for barasaaidanraphael-jpg/python.",
+  "version": "1.0.0",
+  "author": {
+    "name": "barasaaidanraphael-jpg"
+  },
+  "repository": "https://github.com/barasaaidanraphael-jpg/python"
+}
